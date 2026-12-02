@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "듀얼 리스닝 - 영어(L) + 한국어(R)",
+  "version": "0.2.0",
+  "description": "같은 유튜브 영상을 영어 원본과 한국어 더빙으로 동시에 재생하고, 왼쪽/오른쪽 귀로 나눠 들으며 영어 공부를 합니다.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["bridge.js"],
+      "world": "MAIN",
+      "all_frames": true,
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["panel.css"],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ]
+}
