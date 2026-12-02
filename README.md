@@ -47,6 +47,10 @@
 3. **이어폰을 끼고** 듣습니다.
 4. 재생, 정지, 구간 이동은 **왼쪽 메인 영상에서** 하세요. 오른쪽은 자동으로 따라옵니다.
 
+## 📱 모바일에서 쓰고 싶다면
+
+크롬 확장은 PC 전용입니다. 안드로이드폰에서는 **파이어폭스**용 버전을 쓸 수 있어요. [Releases](https://github.com/chiprgmj/Dual-Listen/releases/latest)에서 `.xpi` 파일을 받아, 릴리스 페이지의 설치 방법대로 설치하세요. (실험 버전이며, 자동 업데이트는 되지 않습니다.)
+
 ## 추천 채널
 
 한국어 더빙이 있는 영어 채널입니다. 2026년 12월에 각 채널의 최근 영상으로 한국어 오디오 트랙을 직접 확인했습니다.
@@ -114,6 +118,8 @@ A Chrome extension for language learners: it plays the same YouTube video twice 
 **Install:** download this repo, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked**, and select the `extension` folder.
 
 **Requirements:** the video must have a Korean dubbed audio track (⚙ → Audio track). Use headphones.
+
+**Android:** a Firefox version is available in [Releases](https://github.com/chiprgmj/Dual-Listen/releases/latest) (experimental, no auto-update).
 
 **Recommended channels (Korean dub checked Dec 2026):** [The Diary Of A CEO](https://www.youtube.com/@TheDiaryOfACEO) ⭐, [Huberman Lab](https://www.youtube.com/@hubermanlab), [Ali Abdaal](https://www.youtube.com/@aliabdaal), [Johnny Harris](https://www.youtube.com/@johnnyharris), [CNBC](https://www.youtube.com/@CNBC), [Vox](https://www.youtube.com/@Vox), [Mark Rober](https://www.youtube.com/@MarkRober), [MrBeast](https://www.youtube.com/@MrBeast). Availability varies by video.
 
